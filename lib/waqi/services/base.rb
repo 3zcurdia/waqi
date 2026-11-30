@@ -17,15 +17,18 @@ module Waqi
       end
 
       def path
-        raise 'path has not beed defined'
+        raise NotImplementedError, 'path has not been defined'
       end
 
       private
 
       def parse(response)
         parsed_response = JSON.parse(response.body, symbolize_names: true)
-        raise "API Error: #{parsed_response[:data]}" if parsed_response[:status] == 'error'
+        raise Waqi::Error, "API Error: #{parsed_response[:data]}" if parsed_response[:status] == 'error'
+
         parsed_response[:data]
+      rescue JSON::ParserError
+        raise Waqi::Error, "Invalid JSON response (HTTP #{response.status})"
       end
     end
   end

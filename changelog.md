@@ -3,12 +3,19 @@
 ## Unreleased
 
 ### Breaking changes
-- Minimum supported Ruby version is now 4.0.10; Ruby 2.3–3.x are no longer supported.
+- Minimum supported Ruby version is now 4.0.0; Ruby 2.3–3.x are no longer supported.
+- Upgraded Faraday from 1.x to 2.x (`~> 2.0`).
 - Development dependencies upgraded to minitest 6.x, pry 0.16.x, and webmock 4.x.
 
 ### Changed
 - Replaced deprecated `URI.escape` with `URI::RFC2396_PARSER.escape` in `Waqi::Service::City`.
 - Updated RuboCop target Ruby version to 4.0.
+- Moved development dependencies from the gemspec to the `Gemfile`.
+- Added gemspec metadata (homepage, source code, changelog URIs, MFA required).
+- Replaced `git ls-files` with an explicit file list in the gemspec.
+- Added `Waqi::Error` (subclass of `RuntimeError`) raised for API and JSON parse errors.
+- Replaced Travis CI with GitHub Actions (`.github/workflows/ci.yml`).
+- Removed `.travis.yml`.
 
 ## v0.0.1..v0.0.2 
 

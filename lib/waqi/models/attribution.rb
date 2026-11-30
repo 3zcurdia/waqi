@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 module Waqi
-  class Attribution < Struct.new(:name, :url)
+  Attribution = Struct.new(:name, :url) do
     def self.parse(hash)
       new(*hash.values_at(*members))
     end

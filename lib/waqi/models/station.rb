@@ -3,13 +3,14 @@
 module Waqi
   class Station
     attr_reader :city, :attributions
+
     def self.parse(hash)
       city = if hash[:city]
                City.parse(hash[:city])
              elsif hash[:name]
                City.parse(hash)
              end
-      attributions = hash[:attributions] ? hash[:attributions] : []
+      attributions = hash[:attributions] || []
       new(city: city, attributions: attributions.map { |a| Attribution.parse(a) })
     end
 

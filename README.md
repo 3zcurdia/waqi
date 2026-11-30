@@ -1,7 +1,11 @@
 # Waqi
-[![Build Status](https://travis-ci.org/3zcurdia/waqi.svg?branch=master)](https://travis-ci.org/3zcurdia/waqi) [![Code Climate](https://lima.codeclimate.com/github/3zcurdia/waqi/badges/gpa.svg)](https://lima.codeclimate.com/github/3zcurdia/waqi)
+[![CI](https://github.com/3zcurdia/waqi/actions/workflows/ci.yml/badge.svg)](https://github.com/3zcurdia/waqi/actions/workflows/ci.yml)
 
 [Air Quality Open Data Platform](http://aqicn.org/api/) ruby wrapper
+
+## Requirements
+
+Ruby >= 4.0.0
 
 ## Installation
 
@@ -59,6 +63,18 @@ Search by keyword, it returns an array of StationData
 
 ```ruby
   client.search('bangalore')
+```
+
+## Error handling
+
+API errors raise `Waqi::Error`, a subclass of `RuntimeError`:
+
+```ruby
+begin
+  client.city_feed('shanghai')
+rescue Waqi::Error => e
+  puts e.message
+end
 ```
 
 ## Contributing
