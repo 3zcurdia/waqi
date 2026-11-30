@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.1.0
 
 ### Breaking changes
 - Minimum supported Ruby version is now 4.0.0; Ruby 2.3–3.x are no longer supported.
