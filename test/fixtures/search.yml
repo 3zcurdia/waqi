@@ -8,7 +8,7 @@ http_interactions:
       string: ''
     headers:
       User-Agent:
-      - Faraday v0.11.0
+      - Faraday v2.15.1
       Accept-Encoding:
       - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
       Accept:
@@ -21,7 +21,7 @@ http_interactions:
       Server:
       - nginx
       Date:
-      - Thu, 16 Feb 2017 06:44:03 GMT
+      - Mon, 30 Nov 2026 20:28:04 GMT
       Content-Type:
       - application/json; charset=UTF-8
       Transfer-Encoding:
@@ -33,19 +33,30 @@ http_interactions:
       Access-Control-Allow-Origin:
       - "*"
       X-Gen-Time:
-      - '9199'
+      - 45.993496ms
       X-Powered-By:
-      - rxstreamer-waqi/1.1
+      - rxstreamer-waqi/1.3
     body:
       encoding: ASCII-8BIT
-      string: '{"status":"ok","data":[{"uid":8190,"aqi":"-","time":{"tz":"+0800","stime":"2016-10-12
-        03:00:00","vtime":1476208800},"station":{"name":"BTM, Bangalore, India","geo":[42.909409,129.471868],"url":"india/bangalore/btm"}},{"uid":8191,"aqi":"-","time":{"tz":"+0800","stime":"2016-10-12
-        03:00:00","vtime":1476208800},"station":{"name":"BWSSB, Bangalore, India","geo":[42.909409,129.471868],"url":"india/bangalore/bwssb"}},{"uid":3758,"aqi":"-","time":{"tz":"+0800","stime":"2016-10-12
-        03:00:00","vtime":1476208800},"station":{"name":"Peenya, Bangalore, India","geo":[42.909409,129.471868],"url":"india/bangalore/peenya"}},{"uid":8687,"aqi":"-","time":{"tz":"+0800","stime":"2016-10-12
-        03:00:00","vtime":1476208800},"station":{"name":"SaneguravaHalli, Bangalore,
-        India","geo":[42.909409,129.471868],"url":"india/bangalore/saneguravahalli"}},{"uid":8686,"aqi":"-","time":{"tz":"+0800","stime":"2016-10-12
-        03:00:00","vtime":1476208800},"station":{"name":"City Railway Station, Bangalore,
-        India","geo":[42.909409,129.471868],"url":"india/bangalore/city-railway-station"}}]}'
-    http_version:
-  recorded_at: Thu, 16 Feb 2017 06:44:02 GMT
-recorded_with: VCR 3.0.3
+      string: '{"status":"ok","data":[{"uid":8190,"aqi":"137","time":{"tz":"+05:30","stime":"2026-11-30
+        19:00:00","vtime":1796045400},"station":{"name":"BTM, Bangalore, India","geo":[12.9135218,77.5950804],"url":"india/bangalore/btm","country":"IN"}},{"uid":11276,"aqi":"137","time":{"tz":"+05:30","stime":"2026-11-30
+        19:00:00","vtime":1796045400},"station":{"name":"bangalore; Jayanagar 5th
+        Block, Bengaluru, India","geo":[12.920984,77.584908],"url":"india/bengaluru/jayanagar-5th-block","country":"IN"}},{"uid":11428,"aqi":"94","time":{"tz":"+05:30","stime":"2026-11-30
+        19:00:00","vtime":1796045400},"station":{"name":"bangalore; Hebbal, Bengaluru,
+        India","geo":[13.029152,77.585901],"url":"india/bengaluru/hebbal","country":"IN"}},{"uid":11293,"aqi":"80","time":{"tz":"+05:30","stime":"2026-11-30
+        16:00:00","vtime":1796034600},"station":{"name":"bangalore; Silk Board, Bengaluru,
+        India","geo":[12.917348,77.622813],"url":"india/bengaluru/silk-board","country":"IN"}},{"uid":8686,"aqi":"73","time":{"tz":"+05:30","stime":"2026-11-30
+        19:00:00","vtime":1796045400},"station":{"name":"City Railway Station, Bangalore,
+        India","geo":[12.9756843,77.5660749],"url":"india/bangalore/city-railway-station","country":"IN"}},{"uid":11270,"aqi":"55","time":{"tz":"+05:30","stime":"2026-11-26
+        17:00:00","vtime":1795692600},"station":{"name":"bangalore; Hombegowda Nagar,
+        Bengaluru, India","geo":[12.938539,77.5901],"url":"india/bengaluru/hombegowda-nagar","country":"IN"}},{"uid":8687,"aqi":"53","time":{"tz":"+05:30","stime":"2026-11-30
+        20:00:00","vtime":1796049000},"station":{"name":"SaneguravaHalli, Bangalore,
+        India","geo":[12.990328,77.5431385],"url":"india/bangalore/saneguravahalli","country":"IN"}},{"uid":11312,"aqi":"14","time":{"tz":"+05:30","stime":"2026-11-30
+        19:00:00","vtime":1796045400},"station":{"name":"bangalore; Bapuji Nagar,
+        Bengaluru, India","geo":[12.951913,77.539784],"url":"india/bengaluru/bapuji-nagar","country":"IN"}},{"uid":12441,"aqi":"-","time":{"tz":"+05:30","stime":"2026-06-23
+        10:00:00","vtime":1782189000},"station":{"name":"bangalore; BWSSB Kadabesanahalli,
+        Bengaluru, India","geo":[12.9352049,77.6814488],"url":"india/bengaluru/bwssb-kadabesanahalli","country":"IN"}},{"uid":8191,"aqi":"-","time":{"tz":"+05:30","stime":"1970-01-01
+        00:00:00","vtime":0},"station":{"name":"BWSSB, Bangalore, India","geo":[12.9352049,77.6814488],"url":"india/bangalore/bwssb","country":"IN"}},{"uid":3758,"aqi":"110","time":{"tz":"+05:30","stime":"2026-11-30
+        19:00:00","vtime":1796045400},"station":{"name":"Peenya, Bangalore, India","geo":[13.0270199,77.494094],"url":"india/bangalore/peenya"}}]}'
+  recorded_at: Mon, 30 Nov 2026 20:28:04 GMT
+recorded_with: VCR 6.4.1

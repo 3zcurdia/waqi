@@ -8,7 +8,7 @@ http_interactions:
       string: ''
     headers:
       User-Agent:
-      - Faraday v0.11.0
+      - Faraday v2.15.1
       Accept-Encoding:
       - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
       Accept:
@@ -21,7 +21,7 @@ http_interactions:
       Server:
       - nginx
       Date:
-      - Wed, 15 Feb 2017 09:19:20 GMT
+      - Mon, 30 Nov 2026 20:28:06 GMT
       Content-Type:
       - application/json; charset=UTF-8
       Transfer-Encoding:
@@ -33,16 +33,13 @@ http_interactions:
       Access-Control-Allow-Origin:
       - "*"
       X-Gen-Time:
-      - '1486'
+      - !binary |-
+        NDU4LjMwM8K1cw==
       X-Powered-By:
-      - rxstreamer-waqi/1.1
+      - rxstreamer-waqi/1.3
     body:
       encoding: ASCII-8BIT
-      string: '{"status":"ok","data":{"aqi":65,"idx":3900,"attributions":[{"url":"http://www.arb.ca.gov/","name":"CARB
-        - California Air Resources Board"},{"url":"http://www.airnow.gov/","name":"Air
-        Now - US EPA"}],"city":{"geo":[37.76595,-122.39902],"name":"San Francisco-Arkansas
-        Street, San Francisco, California","url":"http://aqicn.org/city/california/san-francisco/san-francisco-arkansas-street/"},"dominentpol":"pm25","iaqi":{"co":{"v":6.9},"h":{"v":93},"no2":{"v":28.8},"o3":{"v":1.6},"p":{"v":1024.49},"pm25":{"v":65},"so2":{"v":1.5},"t":{"v":9.95}},"time":{"s":"2017-02-15
-        00:00:00","tz":"-08:00","v":1487116800}}}'
-    http_version:
-  recorded_at: Wed, 15 Feb 2017 09:19:18 GMT
-recorded_with: VCR 3.0.3
+      string: !binary |-
+        eyJzdGF0dXMiOiJvayIsImRhdGEiOnsiYXFpIjoxMDIsImlkeCI6MTQzNywiYXR0cmlidXRpb25zIjpbeyJ1cmwiOiJodHRwczovL3N0aGouc2guZ292LmNuLyIsIm5hbWUiOiJTaGFuZ2hhaSBFbnZpcm9ubWVudCBNb25pdG9yaW5nIENlbnRlcijkuIrmtbfluILnjq/looPnm5HmtYvkuK3lv4MpIn0seyJ1cmwiOiJodHRwOi8vMTA2LjM3LjIwOC4yMzM6MjAwMzUvZW1jcHVibGlzaC8iLCJuYW1lIjoiQ2hpbmEgTmF0aW9uYWwgVXJiYW4gYWlyIHF1YWxpdHkgcmVhbC10aW1lIHB1Ymxpc2hpbmcgcGxhdGZvcm0gKOWFqOWbveWfjuW4guepuuawlOi0qOmHj+WunuaXtuWPkeW4g+W5s+WPsCkifSx7InVybCI6Imh0dHBzOi8vY2hpbmEudXNlbWJhc3N5LWNoaW5hLm9yZy5jbi9lbWJhc3N5LWNvbnN1bGF0ZXMvc2hhbmdoYWkvYWlyLXF1YWxpdHktbW9uaXRvci1zdGF0ZWFpci8iLCJuYW1lIjoiVS5TLiBDb25zdWxhdGUgU2hhbmdoYWkgQWlyIFF1YWxpdHkgTW9uaXRvciJ9LHsidXJsIjoiaHR0cHM6Ly93YXFpLmluZm8vIiwibmFtZSI6IldvcmxkIEFpciBRdWFsaXR5IEluZGV4IFByb2plY3QifV0sImNpdHkiOnsiZ2VvIjpbMzEuMjA0NzM3MiwxMjEuNDQ4OTAxN10sIm5hbWUiOiJTaGFuZ2hhaSAo5LiK5rW3KSIsInVybCI6Imh0dHBzOi8vYXFpY24ub3JnL2NpdHkvc2hhbmdoYWkiLCJsb2NhdGlvbiI6IiJ9LCJkb21pbmVudHBvbCI6InBtMjUiLCJpYXFpIjp7ImNvIjp7InYiOjYuNH0sImgiOnsidiI6MTAwfSwibm8yIjp7InYiOjIwLjJ9LCJvMyI6eyJ2IjoyNC40fSwicCI6eyJ2IjoxMDIyfSwicG0xMCI6eyJ2Ijo1NH0sInBtMjUiOnsidiI6MTAyfSwic28yIjp7InYiOjYuMX0sInQiOnsidiI6MTB9LCJ3Ijp7InYiOjAuNX19LCJ0aW1lIjp7InMiOiIyMDI2LTEyLTAxIDAyOjAwOjAwIiwidHoiOiIrMDg6MDAiLCJ2IjoxNzk2MDkwNDAwLCJpc28iOiIyMDI2LTEyLTAxVDAyOjAwOjAwKzA4OjAwIn0sImZvcmVjYXN0Ijp7ImRhaWx5Ijp7Im8zIjpbeyJhdmciOjEsImRheSI6IjIwMjUtMDQtMDUiLCJtYXgiOjEsIm1pbiI6MX1dLCJwbTEwIjpbeyJhdmciOjQzLCJkYXkiOiIyMDI2LTExLTI5IiwibWF4Ijo0MywibWluIjo0M30seyJhdmciOjcwLCJkYXkiOiIyMDI2LTExLTMwIiwibWF4Ijo3MywibWluIjo0Nn0seyJhdmciOjEyMCwiZGF5IjoiMjAyNi0xMi0wMSIsIm1heCI6MTIzLCJtaW4iOjkwfSx7ImF2ZyI6MTE5LCJkYXkiOiIyMDI2LTEyLTAyIiwibWF4IjoxMjMsIm1pbiI6NzB9LHsiYXZnIjo5NSwiZGF5IjoiMjAyNi0xMi0wMyIsIm1heCI6MTIzLCJtaW4iOjU4fSx7ImF2ZyI6NzUsImRheSI6IjIwMjYtMTItMDQiLCJtYXgiOjEyMywibWluIjo2NX0seyJhdmciOjY1LCJkYXkiOiIyMDI2LTEyLTA1IiwibWF4Ijo3MywibWluIjo1Nn0seyJhdmciOjc3LCJkYXkiOiIyMDI2LTEyLTA2IiwibWF4IjoxMjMsIm1pbiI6NDZ9LHsiYXZnIjo2MiwiZGF5IjoiMjAyNi0xMi0wNyIsIm1heCI6MTIzLCJtaW4iOjQ3fV0sInBtMjUiOlt7ImF2ZyI6MTQxLCJkYXkiOiIyMDI2LTExLTI5IiwibWF4IjoxNDEsIm1pbiI6MTQxfSx7ImF2ZyI6MTcwLCJkYXkiOiIyMDI2LTExLTMwIiwibWF4IjoxNzQsIm1pbiI6MTM4fSx7ImF2ZyI6MjQ3LCJkYXkiOiIyMDI2LTEyLTAxIiwibWF4IjoyNTIsIm1pbiI6MTkyfSx7ImF2ZyI6MjQ0LCJkYXkiOiIyMDI2LTEyLTAyIiwibWF4IjoyNTIsIm1pbiI6MTcxfSx7ImF2ZyI6MjA4LCJkYXkiOiIyMDI2LTEyLTAzIiwibWF4IjoyNTIsIm1pbiI6MTQxfSx7ImF2ZyI6MTczLCJkYXkiOiIyMDI2LTEyLTA0IiwibWF4IjoyNTIsIm1pbiI6MTYwfSx7ImF2ZyI6MTY1LCJkYXkiOiIyMDI2LTEyLTA1IiwibWF4IjoxNzcsIm1pbiI6MTU2fSx7ImF2ZyI6MTc4LCJkYXkiOiIyMDI2LTEyLTA2IiwibWF4IjoyNTIsIm1pbiI6MTM4fSx7ImF2ZyI6MTYxLCJkYXkiOiIyMDI2LTEyLTA3IiwibWF4IjoyNTIsIm1pbiI6MTM4fV0sInV2aSI6W3siYXZnIjoxLCJkYXkiOiIyMDI2LTExLTMwIiwibWF4Ijo0LCJtaW4iOjB9LHsiYXZnIjoxLCJkYXkiOiIyMDI2LTEyLTAxIiwibWF4IjozLCJtaW4iOjB9LHsiYXZnIjoxLCJkYXkiOiIyMDI2LTEyLTAyIiwibWF4Ijo0LCJtaW4iOjB9LHsiYXZnIjoxLCJkYXkiOiIyMDI2LTEyLTAzIiwibWF4IjozLCJtaW4iOjB9LHsiYXZnIjoxLCJkYXkiOiIyMDI2LTEyLTA0IiwibWF4IjoyLCJtaW4iOjB9LHsiYXZnIjowLCJkYXkiOiIyMDI2LTEyLTA1IiwibWF4IjowLCJtaW4iOjB9XX19LCJkZWJ1ZyI6eyJzeW5jIjoiMjAyNi0xMi0wMVQwNToyNzoxMSswOTowMCJ9fX0=
+  recorded_at: Mon, 30 Nov 2026 20:28:06 GMT
+recorded_with: VCR 6.4.1
