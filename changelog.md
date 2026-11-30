@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Breaking changes
+- Minimum supported Ruby version is now 4.0.10; Ruby 2.3–3.x are no longer supported.
+- Development dependencies upgraded to minitest 6.x, pry 0.16.x, and webmock 4.x.
+
+### Changed
+- Replaced deprecated `URI.escape` with `URI::RFC2396_PARSER.escape` in `Waqi::Service::City`.
+- Updated RuboCop target Ruby version to 4.0.
+
 ## v0.0.1..v0.0.2 
 
 * [de87561](https://github.com/3zcurdia/waqi/commit/de875614abdfd1c01b73ae8d73b9e16be6916e1b) update version [Luis Ezcurdia](mailto:ing.ezcurdia@gmail.com)

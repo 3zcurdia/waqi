@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+require 'uri'
+
 module Waqi
   module Service
     class City < Base
@@ -9,7 +11,7 @@ module Waqi
       end
 
       def path
-        URI.escape("/feed/#{@name}/")
+        URI::RFC2396_PARSER.escape("/feed/#{@name}/")
       end
     end
   end
